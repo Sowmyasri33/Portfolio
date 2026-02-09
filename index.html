@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sowmyasri Kankipati - Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #fff;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: #2c3e50;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        main {
+            margin-top: 80px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 10rem 2rem 6rem;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-top: 1rem;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2.4rem;
+        }
+
+        /* About */
+        .about-text {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .skill-item {
+            background: #ecf0f1;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Education */
+        .education-item {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .grade {
+            background: #3498db;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 1.5rem;
+        }
+
+        .project-body {
+            padding: 1.5rem;
+        }
+
+        .tech-tag {
+            background: #ecf0f1;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-right: 0.4rem;
+        }
+
+        /* Achievements */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 2rem;
+        }
+
+        .achievement-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .achievement-card i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact */
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#" class="logo">Sowmyasri</a>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <h1>Sowmyasri Kankipati</h1>
+    <p>Computer Science Student | Web Developer | ML Enthusiast</p>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-text">
+            <p>
+                Motivated Computer Science undergraduate with strong interest in software development,
+                web technologies, and machine learning. I enjoy building scalable applications and
+                solving real-world problems.
+            </p>
+            <p>
+                With a solid foundation in DSA, DBMS, OOPs, and hands-on project experience,
+                I continuously strive to improve my technical and problem-solving skills.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>Organic Waste Management System</h3>
+                </div>
+                <div class="project-body">
+                    <p>
+                        Web platform connecting organic waste sellers with buyers for reuse in composting
+                        and farming. Includes authentication, product listings, eco-products page,
+                        and feedback system.
+                    </p>
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>
+                        <a href="https://github.com/Sowmyasri33/heart_disesase-prediction"
+                           target="_blank" style="color:white;text-decoration:none">
+                           Heart Disease Prediction (ML)
+                        </a>
+                    </h3>
+                </div>
+                <div class="project-body">
+                    <p>
+                        Built a machine learning model to predict heart disease using clinical data.
+                        Achieved <b>95% accuracy</b> using Random Forest.
+                    </p>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Scikit-learn</span>
+                    <span class="tech-tag">Pandas</span>
+                    <span class="tech-tag">NumPy</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>
+                        <a href="https://github.com/Sowmyasri33/cafe-management-java"
+                           target="_blank" style="color:white;text-decoration:none">
+                           Cafe Management System
+                        </a>
+                    </h3>
+                </div>
+                <div class="project-body">
+                    <p>
+                        Java-based application to manage menu items, orders, and billing.
+                        Implemented full CRUD operations using JDBC and MySQL.
+                    </p>
+                    <span class="tech-tag">Java</span>
+                    <span class="tech-tag">JDBC</span>
+                    <span class="tech-tag">MySQL</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="achievements">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+
+            <div class="achievement-card">
+                <i class="fas fa-certificate"></i>
+                <h3>NPTEL IoT Certification</h3>
+                <p>Completed 12-week NPTEL course with <b>80%</b>.</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-trophy"></i>
+                <h3>Ideathon – 2nd Place</h3>
+                <p>Recognized for an innovative technical solution.</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Hackathon</h3>
+                <p>Participated in a 16-hour hackathon and successfully delivered a project.</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Cyber Security Workshop</h3>
+                <p>Gained practical exposure to cyber security concepts.</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-code"></i>
+                <h3>LeetCode</h3>
+                <p>Solved <b>180+</b> problems.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="contact-card">
+            <p>Email: <a href="mailto:kankipatisowmyasri@gmail.com">kankipatisowmyasri@gmail.com</a></p>
+            <p>Location: Andhra Pradesh, India</p>
+            <p>
+                <a href="https://github.com/Sowmyasri33">GitHub</a> |
+                <a href="https://www.linkedin.com/in/sowmyasri-kankipati-5105a6262">LinkedIn</a> |
+                <a href="https://leetcode.com/u/kankipatisowmyasri">LeetCode</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Sowmyasri Kankipati © 2026</p>
+</footer>
+
+</body>
+</html>
